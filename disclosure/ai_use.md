@@ -27,3 +27,8 @@ Week 5: Gemini 3.1 Pro
 Helped me come up with RACI dependencies
 Prompt: Please explain how a RACI chart would work based on my project and the teams listed. 
 Gave me a description of a few points on the matrix that allowed me to build upon it to complete the matrix. 
+
+Week 7: Gemini 3.1 Pro
+Helped me set up a template to use for both documents
+Prompt: I need a flexible docx template I can use for both a project closure report and a post mortem report
+Gave me a template that I was able to use for both documents, making organizing my thoughts on both much easier. 
